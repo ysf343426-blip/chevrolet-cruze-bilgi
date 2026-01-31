@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chevrolet Cruze | Performans ve Konforun Buluştuğu Yer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="#" class="logo">
+                <span class="logo-chevrolet">CHEVROLET</span>
+                <span class="logo-cruze">CRUZE</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero">Ana Sayfa</a></li>
+                <li><a href="#about">Hakkında</a></li>
+                <li><a href="#specs">Özellikler</a></li>
+                <li><a href="#features">Donanım</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Menü">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-bg">
+                <div class="hero-gradient"></div>
+                <div class="hero-grid"></div>
+            </div>
+            <div class="hero-content">
+                <p class="hero-tag">2024 Model</p>
+                <h1 class="hero-title">
+                    <span class="hero-title-main">CHEVROLET</span>
+                    <span class="hero-title-sub">CRUZE</span>
+                </h1>
+                <p class="hero-desc">Performans ve konforun mükemmel dengesi. Her yolculukta fark yaratan kompakt sedan deneyimi.</p>
+                <div class="hero-cta">
+                    <a href="#specs" class="btn btn-primary">Özellikleri Keşfet</a>
+                    <a href="#gallery" class="btn btn-secondary">Görüntüle</a>
+                </div>
+            </div>
+            <div class="hero-car">
+                <div class="car-placeholder">
+                    <div class="car-silhouette">
+                        <svg viewBox="0 0 600 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="carGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#1a1a2e"/>
+                                    <stop offset="50%" style="stop-color:#16213e"/>
+                                    <stop offset="100%" style="stop-color:#0f3460"/>
+                                </linearGradient>
+                                <filter id="carGlow">
+                                    <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                                    <feMerge>
+                                        <feMergeNode in="coloredBlur"/>
+                                        <feMergeNode in="SourceGraphic"/>
+                                    </feMerge>
+                                </filter>
+                            </defs>
+                            <path d="M80 200 L120 180 L180 170 L250 165 L350 165 L420 170 L480 180 L520 200 L530 220 L530 240 L520 250 L80 250 L70 240 Z" fill="url(#carGradient)" stroke="#e94560" stroke-width="2" filter="url(#carGlow)"/>
+                            <ellipse cx="180" cy="250" rx="35" ry="20" fill="#1a1a2e" stroke="#e94560"/>
+                            <ellipse cx="420" cy="250" rx="35" ry="20" fill="#1a1a2e" stroke="#e94560"/>
+                            <path d="M200 175 L250 170 L300 168 L350 170 L400 175" stroke="#e94560" stroke-width="1" fill="none" opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <p class="car-label">Chevrolet Cruze</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <span class="section-tag">Hakkında</span>
+                        <h2 class="section-title">Kompakt Sınıfın Yeni Yıldızı</h2>
+                        <p class="about-text">Chevrolet Cruze, kompakt sedan segmentinde tasarım, performans ve teknolojiyi bir araya getiriyor. Her detayı özenle tasarlanmış bu otomobil, günlük kullanımda konfor sunarken uzun yolculuklarda da sürücüyü yormuyor.</p>
+                        <p class="about-text">Dinamik çizgileri ve sportif silüeti ile dikkat çeken Cruze, 1.4L turbo motor seçeneğiyle güçlü bir sürüş deneyimi sunuyor. Modern kabin tasarımı ve ileri güvenlik donanımları ile ailenizin güvenliği her zaman ön planda.</p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-value">4.666</span>
+                                <span class="stat-label">mm Uzunluk</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">2.700</span>
+                                <span class="stat-label">mm Dingil Mesafesi</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">430</span>
+                                <span class="stat-label">L Bagaj Hacmi</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="about-card">
+                            <div class="card-icon">⚡</div>
+                            <h3>Performans</h3>
+                            <p>1.4L turbo motor ile 150 HP güç, dinamik sürüş hissi</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="card-icon">🛡️</div>
+                            <h3>Güvenlik</h3>
+                            <p>6 hava yastığı, ABS, ESC ve ileri güvenlik sistemleri</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="card-icon">💎</div>
+                            <h3>Konfor</h3>
+                            <p>Otomatik klima, deri döşemeli koltuklar, dokunmatik ekran</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="specs" class="specs">
+            <div class="container">
+                <span class="section-tag">Teknik Özellikler</span>
+                <h2 class="section-title">Motor & Performans</h2>
+                <div class="specs-grid">
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h3>1.4L Turbo</h3>
+                        <p>Motor Hacmi</p>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                            </svg>
+                        </div>
+                        <h3>150 HP</h3>
+                        <p>Maksimum Güç</p>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                            </svg>
+                        </div>
+                        <h3>200 km/h</h3>
+                        <p>Maksimum Hız</p>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2z"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h3>5.7-6.3 L/100km</h3>
+                        <p>Yakıt Tüketimi</p>
+                    </div>
+                </div>
+                <div class="specs-table">
+                    <h3>Boyutlar</h3>
+                    <table>
+                        <tr>
+                            <td>Uzunluk</td>
+                            <td>4.666 mm</td>
+                        </tr>
+                        <tr>
+                            <td>Genişlik</td>
+                            <td>1.807 mm</td>
+                        </tr>
+                        <tr>
+                            <td>Yükseklik</td>
+                            <td>1.460 mm</td>
+                        </tr>
+                        <tr>
+                            <td>Dingil Mesafesi</td>
+                            <td>2.700 mm</td>
+                        </tr>
+                        <tr>
+                            <td>Boş Ağırlık</td>
+                            <td>1.240 - 1.310 kg</td>
+                        </tr>
+                        <tr>
+                            <td>Yakıt Deposu</td>
+                            <td>52 Litre</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <span class="section-tag">Donanım</span>
+                <h2 class="section-title">Üstün Özellikler</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span class="feature-num">01</span>
+                        <h3>Çok Fonksiyonlu Direksiyon</h3>
+                        <p>Kumanda tuşları ile müzik, telefon ve sürüş bilgisayarı kontrolleri</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-num">02</span>
+                        <h3>Otomatik İklim Kontrolü</h3>
+                        <p>İki bölgeli klima sistemi ile ideal kabin sıcaklığı</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-num">03</span>
+                        <h3>Dokunmatik Medya Ekranı</h3>
+                        <p>Apple CarPlay ve Android Auto uyumlu 8 inç ekran</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-num">04</span>
+                        <h3>Otomatik Park Asistanı</h3>
+                        <p>Dikey ve yatay park etmeyi kolaylaştıran sistem</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-num">05</span>
+                        <h3>Isıtmalı Yan Aynalar</h3>
+                        <p>Elektrikli katlanır ve ısıtmalı dış aynalar</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-num">06</span>
+                        <h3>LED Far Sistemi</h3>
+                        <p>Gündüz farı ve LED arka stop lambaları</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <span class="section-tag">Galeri</span>
+                <h2 class="section-title">Cruze Görünümü</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-item-1" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/38/Chevrolet_Cruze_001.JPG')" data-img="https://upload.wikimedia.org/wikipedia/commons/3/38/Chevrolet_Cruze_001.JPG" data-title="Ön Görünüm">
+                        <div class="gallery-overlay">
+                            <span>Ön Görünüm</span>
+                            <span class="gallery-click-hint">Büyütmek için tıklayın</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item gallery-item-2" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/0/03/Chevrolet_Cruze_1.8_LS_2010_%2815681425486%29.jpg')" data-img="https://upload.wikimedia.org/wikipedia/commons/0/03/Chevrolet_Cruze_1.8_LS_2010_%2815681425486%29.jpg" data-title="Yan Profil">
+                        <div class="gallery-overlay">
+                            <span>Yan Profil</span>
+                            <span class="gallery-click-hint">Büyütmek için tıklayın</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item gallery-item-3" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/3b/2017_Chevrolet_Cruze_%28interior%29.jpg')" data-img="https://upload.wikimedia.org/wikipedia/commons/3/3b/2017_Chevrolet_Cruze_%28interior%29.jpg" data-title="İç Mekan">
+                        <div class="gallery-overlay">
+                            <span>İç Mekan</span>
+                            <span class="gallery-click-hint">Büyütmek için tıklayın</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item gallery-item-4" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/34/2017_Chevrolet_Cruze_US_interior.jpg')" data-img="https://upload.wikimedia.org/wikipedia/commons/3/34/2017_Chevrolet_Cruze_US_interior.jpg" data-title="Gösterge Paneli">
+                        <div class="gallery-overlay">
+                            <span>Gösterge Paneli</span>
+                            <span class="gallery-click-hint">Büyütmek için tıklayın</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item gallery-item-5" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/7/72/2017_Chevrolet_Cruze_LT_rear_5.26.18.jpg')" data-img="https://upload.wikimedia.org/wikipedia/commons/7/72/2017_Chevrolet_Cruze_LT_rear_5.26.18.jpg" data-title="Arka Görünüm">
+                        <div class="gallery-overlay">
+                            <span>Arka Görünüm</span>
+                            <span class="gallery-click-hint">Büyütmek için tıklayın</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item gallery-item-6" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/3b/Chevrolet_Cruze_-_Interior.jpg')" data-img="https://upload.wikimedia.org/wikipedia/commons/3/3b/Chevrolet_Cruze_-_Interior.jpg" data-title="İç Mekan Detayı">
+                        <div class="gallery-overlay">
+                            <span>İç Mekan Detayı</span>
+                            <span class="gallery-click-hint">Büyütmek için tıklayın</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="lightbox" class="lightbox" aria-hidden="true">
+                <button class="lightbox-close" aria-label="Kapat">&times;</button>
+                <img src="" alt="" class="lightbox-img">
+                <p class="lightbox-title"></p>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Test Sürüşüne Hazır mısınız?</h2>
+                    <p>Chevrolet Cruze'u yakından görmek ve deneyimlemek için en yakın bayiimizi ziyaret edin.</p>
+                    <a href="#" class="btn btn-primary btn-lg">Bayi Bul</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-chevrolet">CHEVROLET</span>
+                    <span class="logo-cruze">CRUZE</span>
+                </div>
+                <p class="footer-text">© 2024 Chevrolet Cruze Tanıtım Sitesi. Tüm hakları saklıdır.</p>
+                <div class="footer-links">
+                    <a href="#">Gizlilik</a>
+                    <a href="#">Kullanım Koşulları</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
